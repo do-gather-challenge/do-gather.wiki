@@ -319,6 +319,6 @@ export const validateUserInput() {};
 export const getUserErrorMessage() {};
 ```
 
-## 커스텀 훅 규칙
+### 커스텀 훅 규칙
 
 1개의 파일은 1가지 기능을 가진 훅으로 구성한다. (파일 1개 = hook 1개)
